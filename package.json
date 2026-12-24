@@ -85,7 +85,15 @@
     },
     "fflate": "^0.8.3",
     "@vercel/nft": {
-      "glob": "^14.0.3"
+      "glob": "^14.0.3",
+      "@mapbox/node-pre-gyp": {
+        "tar": "^8.1.0"
+      }
+    },
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0",
+      "domutils": "^4.1.0"
     }
   },
   "prettier": {
